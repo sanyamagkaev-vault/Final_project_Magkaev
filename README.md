@@ -4,6 +4,9 @@
 ссылка на код: https://colab.research.google.com/drive/1ZF1CKh7MtSMH2FCcq2rVGCpFUNfO6JAD?usp=sharing
 
 
+ссылка на файлы: https://drive.google.com/drive/folders/1negnvPOg65ZtDkj9sFA7djqSSQQ_oRrg?usp=sharing
+
+
 ## 1. Скачивание генома и аннотации
 
 Название вида: Mytilus coruscus (мидия корейская).
