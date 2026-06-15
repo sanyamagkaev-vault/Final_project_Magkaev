@@ -1,7 +1,7 @@
 # Final_project_Magkaev
 
 
-ссылка на код: https://colab.research.google.com/drive/1ZF1CKh7MtSMH2FCcq2rVGCpFUNfO6JAD?usp=sharing
+ссылка на код: [https://colab.research.google.com/drive/1ZF1CKh7MtSMH2FCcq2rVGCpFUNfO6JAD?usp=sharing](https://colab.research.google.com/drive/1lJZu_sTMAYMFgt5pM5OiQ8PLTncgmDvu?usp=sharing)
 
 
 ссылка на файлы: https://drive.google.com/drive/folders/1negnvPOg65ZtDkj9sFA7djqSSQQ_oRrg?usp=sharing
@@ -83,7 +83,7 @@ EGF                    283
 | introns    |                  7636 |               0.2472 |                     549796 |       0.273  |                          2043 |          0.2518 |
 | promoters  |                   869 |               0.0281 |                      57887 |       0.0287 |                           238 |          0.0293 |
 | downstream |                    89 |               0.0029 |                       8692 |       0.0043 |                            32 |          0.0039 |
-| intergenic |                 22273 |               0.7211 |                          0 |       0      |                          5609 |          0.6912 |
+| intergenic |                 22273 |               0.7211 |                    1276526 |       0.6759 |                          5609 |          0.6912 |
 
 
 Таблица 2 – число и доля участков региона, содержащих структуру:
@@ -95,7 +95,7 @@ EGF                    283
 | introns    |                            15768 |                          0.0279 |                    25204 |                  0.1393 |                        1297 |                     0.0075 |
 | promoters  |                              922 |                          0.0143 |                     3564 |                  0.0898 |                         168 |                     0.0047 |
 | downstream |                               97 |                          0.0015 |                      619 |                  0.0156 |                          26 |                     0.0007 |
-| intergenic |                            13497 |                          0.2343 |                        0 |                  0      |                        2489 |                     0.1966 |
+| intergenic |                            13497 |                          0.2343 |                    19171 |                  0.6626 |                        2489 |                     0.1966 |
 
 
 ## 5. Сравнение с фоном
